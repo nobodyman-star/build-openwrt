@@ -234,7 +234,8 @@ if [[ $TOOLCHAIN = 'true' ]]; then
 else
     echo "REBUILD_TOOLCHAIN=true" >>$GITHUB_ENV
 fi
-
+#添加插件源到feeds
+echo "src-git trafficctl https://github.com/YusDyr/luci-app-trafficctl.git" >> feeds.conf.default
 # 更新&安装插件
 begin_time=$(date '+%H:%M:%S')
 ./scripts/feeds update -a 1>/dev/null 2>&1
