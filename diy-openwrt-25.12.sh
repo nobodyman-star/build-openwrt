@@ -269,6 +269,8 @@ clone_dir https://github.com/kiddin9/op-packages luci-app-qosmate qosmate luci-a
 git_clone https://github.com/nobodyman-star/console-menu console-menu
 git_clone https://github.com/istoreos/istore istore
 git_clone https://github.com/timsaya/openwrt-bandix openwrt-bandix
+clone_dir https://github.com/timsaya/openwrt-bandix-plus openwrt-bandix-plus
+clone_dir https://github.com/timsaya/luci-app-bandix-plus luci-app-bandix-plus
 # 科学上网插件
 # clone_all https://github.com/fw876/helloworld
 clone_all https://github.com/Openwrt-Passwall/openwrt-passwall
